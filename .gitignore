@@ -1,0 +1,48 @@
+#Large Files
+
+*.bam
+*.bai
+*.fastq.gz
+*.fq.gz
+*.fastqc.html
+*.fastqc.zip
+*.vcf
+*.vcf.gz
+*.tbi
+*.fa
+*.fai
+*.dict
+*.csi
+*.tar.gz
+*.html
+*.txt
+*.table
+*.tsv
+
+#Pipeline Directories
+aligned/
+multiqc/
+reads/
+tmp/
+annotate_vcf/
+dedup/	
+pileup/
+results/
+vcf/
+bqsr/	
+fastqc/
+pon_dir/
+scripts/
+
+# Resources
+resources/
+
+# Snakemake metadata
+.snakemake/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc

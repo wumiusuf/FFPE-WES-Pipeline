@@ -1,0 +1,33 @@
+ref: "/Volumes/ssd/bioinformatics_workshop/genomes/hg38/hg38.fa"
+project_dir: "/Volumes/ssd/bioinformatics_workshop/wes/ffpe"
+resources: "/Volumes/ssd/bioinformatics_workshop/resources"
+vep_cache: "/Volumes/ssd/bioinformatics_workshop/resources/vep_cache"
+THREADS: 3
+
+known_sites_1: "/Volumes/ssd/bioinformatics_workshop/resources/Homo_sapiens_assembly38.dbsnp138.vcf.gz"
+known_sites_2: "/Volumes/ssd/bioinformatics_workshop/resources/Homo_sapiens_assembly38.known_indels.vcf.gz"
+known_sites_3: "/Volumes/ssd/bioinformatics_workshop/resources/1000G_omni2.5.hg38.vcf.gz"
+pon: "/Volumes/ssd/bioinformatics_workshop/resources/1000g_pon.hg38.vcf.gz"
+germline: "/Volumes/ssd/bioinformatics_workshop/resources/af-only-gnomad.hg38.vcf.gz"
+small_exac: "/Volumes/ssd/bioinformatics_workshop/resources/small_exac_common_3.hg38.vcf.gz"
+
+samples:
+    tumor_1h: "SRR7890932"
+    tumor_2h: "SRR7890934"
+    tumor_24h: "SRR7890933"
+    normal_1h: "SRR7890952"
+    normal_2h: "SRR7890954"
+    normal_24h: "SRR7890951"
+
+
+pairs:
+    1h:
+        tumor: "tumor_1h"
+        normal: "normal_1h"
+    2h:
+        tumor: "tumor_2h"
+        normal: "normal_2h"
+
+    24h:
+        tumor: "tumor_24h"
+        normal: "normal_24h"
